@@ -1,7 +1,7 @@
 {
-  "version": "4.5.0",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.5.0.zip",
-  "sha256": "0d9cd75babed681428f4766b3dea0ff3e7a2ee2d0b35ab074f4edc75d655a0bb",
+  "version": "4.5.1",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.5.1.zip",
+  "sha256": "72cb4bce782e5a2d16536beb994df671fa56adf0c128aa2fffe917cff2d7176e",
   "notes_ar": "",
   "min_launcher": "4.0.0"
 }
