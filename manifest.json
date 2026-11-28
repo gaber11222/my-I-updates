@@ -1,7 +1,7 @@
 {
-  "version": "5.0.0",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-5.0.0.zip",
-  "sha256": "aa7c3c9af0f279211eb554750a01de8f1db60ea6a9429f0dcf30360f907630b1",
-  "notes_ar": "تفعيل نموذج الرؤية المتخصص PTGaze بثلاث شبكات مدرّبة، إصلاح مكتبة PyYAML التي كانت تمنع تحميلها، تحسين تشخيص النموذج وطلب معايرة جديدة، وإصلاح أخطاء في واجهة المعايرة. كل مزايا وأدوات 4.9 محفوظة.",
+  "version": "5.1.0",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-5.1.0.zip",
+  "sha256": "f1612edfdb61ca3d35e50dc367e6e0ca161f0f90b7232f8371660cc5557adced",
+  "notes_ar": "تقليل الحمل والحرارة: تتبع 20fps، PTGaze الثقيل اختياري، BlazeGaze عبر Core ML وApple Neural Engine، وهندسة عين ثلاثية الأبعاد مع معايرة RBF شخصية. دائرة 1.25 ثانية للمغناطيس فقط بلا نقر تلقائي، وتحسين النقر بالرمش المقصود. كل أدوات 5.0 محفوظة.",
   "min_launcher": "4.0.0"
 }
