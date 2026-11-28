@@ -1,7 +1,7 @@
 {
-  "version": "4.7.0",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.7.0.zip",
-  "sha256": "4b6d13a90607111e190d2c6eb4832103bc8855591526ce290372047f35c6a442",
-  "notes_ar": "",
+  "version": "4.8.0",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.8.0.zip",
+  "sha256": "7f183df1a3ab5fe429b594ae6ceb5fed525a0909f561da11f38b169439a1014a",
+  "notes_ar": "تثبيت المؤشر على حدود الأزرار والأيقونات مع مقاومة الاهتزاز، تحسين اختيار العنصر عبر Accessibility، ومعايرة آمنة داخل مساحة العنصر، والنقر برمشتين خفيفتين.",
   "min_launcher": "4.0.0"
 }
