@@ -1,7 +1,7 @@
 {
-  "version": "4.2.0",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.2.0.zip",
-  "sha256": "f57b34e3a9a432e15f61c27894f386e4082c52e9b7a730af489e0bee7d6c0db4",
-  "notes_ar": "تحديث 4.2.0: مؤشر ناعم ودقيق بين النقاط بدل القفز. اعمل معايرة جديدة مرة واحدة.",
+  "version": "4.2.1",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.2.1.zip",
+  "sha256": "10e3d2e18679aa37c56fbad88c5de32f7ca7833f21e6bb84dc03b2359008c8f0",
+  "notes_ar": "تحديث 4.2.1: معايرة بنقط ثابتة وحركة رقم 8 مع تحريك الراس، نموذج TPS/GPR ناعم، وتثبيت للإشارة. اعمل معايرة جديدة مرة واحدة.",
   "min_launcher": "4.0.0"
 }
