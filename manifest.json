@@ -1,7 +1,7 @@
 {
-  "version": "4.1.1",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.1.1.zip",
-  "sha256": "24ea77b5fab35f76127283e26f0ffd1c72fc2dad010319179d379a8192422a61",
-  "notes_ar": "إصلاح اتجاه الماوس المعكوس. اعمل معايرة جديدة.",
+  "version": "4.2.0",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.2.0.zip",
+  "sha256": "f57b34e3a9a432e15f61c27894f386e4082c52e9b7a730af489e0bee7d6c0db4",
+  "notes_ar": "تحديث 4.2.0: مؤشر ناعم ودقيق بين النقاط بدل القفز. اعمل معايرة جديدة مرة واحدة.",
   "min_launcher": "4.0.0"
 }
