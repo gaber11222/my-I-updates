@@ -1,7 +1,7 @@
 {
-  "version": "4.2.2",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.2.2.zip",
-  "sha256": "51148ed68ad301ff27e6ebc3c3086fe0e4033ad594078c823ea2fa7b8fb732cc",
-  "notes_ar": "تحديث 4.2.2: المؤشر بيثبت لما تثبت عينك (من غير اهتزاز)، المغناطيس بعد ثانية وربع، وتمرير الصفحة بالنظر على حافة الشاشة اليمين.",
+  "version": "4.3.0",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.3.0.zip",
+  "sha256": "48df2f6df60b82d5a1d8875e773efc49a63b01f8c6ea2f14fa34b38bcb8df855",
+  "notes_ar": "",
   "min_launcher": "4.0.0"
 }
