@@ -1,7 +1,7 @@
 {
-  "version": "5.1.0",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-5.1.0.zip",
-  "sha256": "f1612edfdb61ca3d35e50dc367e6e0ca161f0f90b7232f8371660cc5557adced",
-  "notes_ar": "تقليل الحمل والحرارة: تتبع 20fps، PTGaze الثقيل اختياري، BlazeGaze عبر Core ML وApple Neural Engine، وهندسة عين ثلاثية الأبعاد مع معايرة RBF شخصية. دائرة 1.25 ثانية للمغناطيس فقط بلا نقر تلقائي، وتحسين النقر بالرمش المقصود. كل أدوات 5.0 محفوظة.",
+  "version": "5.2.0",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-5.2.0.zip",
+  "sha256": "de78124ad836e5480f081e3f1d55793432a88c7b69bc91c7c01d044a49ec2b0c",
+  "notes_ar": "المؤشر بالعين لا بالرأس: إلغاء تحريك المؤشر بوضع الرأس، ومعايرة جديدة تثبّت نقطة النظر أثناء تحريك الرأس بخمس نقاط ومجموعات مستقلة. دمج المصادر الخفيفة منفصل عن PTGaze الثقيل ولا يعمل إلا بعد معايرة متعددة الأوضاع، والمصدر لا يُستخدم إلا إذا تفوق على النموذج الأساسي 10% في الاختبار المحجوب. كل خصائص 5.1 محفوظة.",
   "min_launcher": "4.0.0"
 }
