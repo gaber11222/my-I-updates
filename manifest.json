@@ -1,7 +1,7 @@
 {
-  "version": "4.8.0",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.8.0.zip",
-  "sha256": "7f183df1a3ab5fe429b594ae6ceb5fed525a0909f561da11f38b169439a1014a",
-  "notes_ar": "تثبيت المؤشر على حدود الأزرار والأيقونات مع مقاومة الاهتزاز، تحسين اختيار العنصر عبر Accessibility، ومعايرة آمنة داخل مساحة العنصر، والنقر برمشتين خفيفتين.",
+  "version": "4.9.0",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.9.0.zip",
+  "sha256": "897faaec677b0a28288a3ea0373134cda9d4f017cf4c91ce3d7f54f40c7b10c8",
+  "notes_ar": "إضافة نموذج EyeTrax ثلاثي الأبعاد، مصادر اختيارية Beam وBlazeGaze ومصادر خارجية عبر localhost، معايرة موحدة لكل مصدر، واختبار دقة 45 نقطة مع تحليل حركة الرأس. كل أدوات ومزايا 4.8 محفوظة.",
   "min_launcher": "4.0.0"
 }
