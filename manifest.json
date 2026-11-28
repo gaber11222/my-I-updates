@@ -1,7 +1,7 @@
 {
-  "version": "4.2.1",
-  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.2.1.zip",
-  "sha256": "10e3d2e18679aa37c56fbad88c5de32f7ca7833f21e6bb84dc03b2359008c8f0",
-  "notes_ar": "تحديث 4.2.1: معايرة بنقط ثابتة وحركة رقم 8 مع تحريك الراس، نموذج TPS/GPR ناعم، وتثبيت للإشارة. اعمل معايرة جديدة مرة واحدة.",
+  "version": "4.2.2",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-4.2.2.zip",
+  "sha256": "51148ed68ad301ff27e6ebc3c3086fe0e4033ad594078c823ea2fa7b8fb732cc",
+  "notes_ar": "تحديث 4.2.2: المؤشر بيثبت لما تثبت عينك (من غير اهتزاز)، المغناطيس بعد ثانية وربع، وتمرير الصفحة بالنظر على حافة الشاشة اليمين.",
   "min_launcher": "4.0.0"
 }
