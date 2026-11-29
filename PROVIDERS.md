@@ -11,7 +11,6 @@ observations of the same screen point under different head poses.
 Lightweight source fusion is separate from the optional heavy PTGaze stack.
 It activates only after a sufficiently varied multi-pose calibration, and a
 source must beat the base model's grouped held-out error by at least 10%.
-This rejects models that load successfully but make the actual cursor worse.
 
 ## Research model status
 
