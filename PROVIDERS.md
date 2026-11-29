@@ -93,3 +93,7 @@ After calibration, press Start. The transparent 4×3 overlay shows the current g
 
 - The hand sensitivity setting now applies to an already-running controller immediately when Settings are saved; it scales the learned index-finger map without requiring recalibration or restart.
 - The self-test explicitly checks that the 3D hand runtime (fasthamer and fasthands) is importable when hybrid mode is enabled, and reports whether the large HaMeR/SOMA-X cache is already present or will be downloaded on first hand calibration.
+
+## 5.3.2 patch
+
+- The default update-feed URL now uses GitHub's direct raw route (refs/heads/main) rather than the raw.githubusercontent.com branch URL. The old branch URL was observed serving a stale cached manifest after a release; the new route was verified to serve the current manifest and download the release ZIP through the existing in-app updater.
