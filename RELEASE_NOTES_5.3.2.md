@@ -1,7 +1,6 @@
-# my I 5.3.2 — update-feed cache fix
+# my I 5.3.2 — updater feed cache and migration fix
 
-- Changes the default updater feed to GitHub's direct raw route at /raw/refs/heads/main/manifest.json. The previous raw.githubusercontent.com branch URL was observed returning a stale manifest after release publication.
-- Retains the 5.3.1 live hand-sensitivity update and explicit fasthamer/fasthands self-test checks.
-- The eye-selected 4×3 grid, nearest-point transition, calibrated 3D thumb-middle contact gate, and unclipped drag remain unchanged.
-
-The application still uses its normal in-app updater. User calibrations and preferences remain in ~/.myi and are not replaced.
+- The default updater URL uses GitHub's direct raw route (refs/heads/main) instead of the stale raw.githubusercontent.com branch URL.
+- Config migration changes legacy raw branch URLs and temporary commit-pinned bootstrap URLs to the moving branch URL, saving only the migrated feed field and preserving every other preference.
+- Retains live hand-sensitivity adjustment, explicit 3D hand runtime self-test, eye-selected 4×3 cells, nearest-point transitions, 3D pinch validation and unbounded drag.
+- The updater keeps user calibration and preference files. Hand calibration remains required before hybrid control starts.
