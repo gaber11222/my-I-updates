@@ -1,0 +1,7 @@
+{
+  "version": "5.3.3",
+  "zip_url": "https://raw.githubusercontent.com/gaber11222/my-I-updates/main/releases/my-I-5.3.3.zip",
+  "sha256": "84517c7b583623de44a691554771a0bb6d48b2890c3b64df4dd520f79cd9049b",
+  "notes_ar": "إصلاح صغير في التشخيص: أصبح يعرض جاهزية fasthamer منفصلة عن كون معايرة اليد لم تُجرَ بعد. مسار التحديث يستخدم feed.json الجديد لتجنب manifest قديم من الكاش. وظائف العين واليد والخانات الاثنتا عشرة والنقر ثلاثي الأبعاد والسحب محفوظة.",
+  "min_launcher": "4.0.0"
+}

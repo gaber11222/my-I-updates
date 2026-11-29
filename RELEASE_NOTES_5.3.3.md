@@ -1,5 +1,6 @@
-# my I 5.3.3 — diagnostics patch
+# my I 5.3.3 — diagnostics and updater-feed path
 
-- Corrects the diagnostics module's import of Python's module-discovery helper. The status now correctly reports that fasthamer is installed and, separately, whether per-user hand calibration exists.
-- Keeps the eye+hand hybrid controller, 12-cell gaze selection, palm-local index mapping and live gain slider, 3D pinch confirmation, drag mode, and the updater-feed migration introduced in 5.3.2.
-- No calibration file is removed or rewritten. The hand calibration wizard still needs genuine touch and false-overlap samples from the user.
+- Fixes diagnostics module discovery so fasthamer runtime availability is reported independently from the missing per-user hand calibration.
+- Switches the default in-app updater feed to the new feed.json path on the moving main branch. This avoids the stale cached response associated with the earlier manifest.json path.
+- Keeps 5.3.2 migration behavior: old raw and temporary commit-pinned URLs are migrated to the stable branch feed while all other user preferences are preserved.
+- Retains the hybrid eye+hand controller, 12-cell gaze selection, nearest-point cell entry, palm-local index movement, per-user 3D contact calibration, and full-screen drag.

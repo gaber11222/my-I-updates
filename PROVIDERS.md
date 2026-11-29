@@ -101,3 +101,7 @@ After calibration, press Start. The transparent 4×3 overlay shows the current g
 ## 5.3.3 patch
 
 - Fixed diagnostics importing Python's module-discovery helper. The diagnostic view now correctly distinguishes an installed fasthamer runtime from a missing hand calibration, instead of reporting a false importlib error.
+
+## 5.3.3 update-feed path
+
+- The app's updater now reads the moving feed.json path. This is a new file path rather than the previously cached manifest.json, while keeping the standard GitHub branch URL and in-app updater semantics. It is also covered by the 5.3.2 migration rule and will be retained after bootstrap.
