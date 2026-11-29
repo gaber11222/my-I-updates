@@ -88,3 +88,8 @@ The new control path is deliberately separate from the eye-only cursor path:
 Use **معايرة اليد والتحكم بالنقر** from the main window. Follow five small index-tip poses (centre, left, right, up, down), then hold a genuine thumb-to-middle touch, then create a visible 2D overlap while keeping the two fingertips separated in depth. The calibration is rejected if the 3D contact and false-overlap samples cannot be separated reliably. No mouse control is active during this wizard.
 
 After calibration, press Start. The transparent 4×3 overlay shows the current gaze-selected cell and the cursor. While dragging, the grid remains visible but no longer constrains the pointer. Adjust **حساسية حركة السبابة داخل المربع** in Settings to fit comfortable fingertip movement.
+
+## 5.3.1 patch
+
+- The hand sensitivity setting now applies to an already-running controller immediately when Settings are saved; it scales the learned index-finger map without requiring recalibration or restart.
+- The self-test explicitly checks that the 3D hand runtime (fasthamer and fasthands) is importable when hybrid mode is enabled, and reports whether the large HaMeR/SOMA-X cache is already present or will be downloaded on first hand calibration.
