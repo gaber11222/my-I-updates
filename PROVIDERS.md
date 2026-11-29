@@ -97,3 +97,7 @@ After calibration, press Start. The transparent 4×3 overlay shows the current g
 ## 5.3.2 patch
 
 - The default update-feed URL now uses GitHub's direct raw route (refs/heads/main) rather than the raw.githubusercontent.com branch URL. The old branch URL was observed serving a stale cached manifest after a release; the new route was verified to serve the current manifest and download the release ZIP through the existing in-app updater.
+
+## 5.3.3 patch
+
+- Fixed diagnostics importing Python's module-discovery helper. The diagnostic view now correctly distinguishes an installed fasthamer runtime from a missing hand calibration, instead of reporting a false importlib error.
